@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/black"
+    tools:context=".MainActivity">
+
+    <ImageView
+        android:id="@+id/capa"
+        android:layout_width="413dp"
+        android:layout_height="245dp"
+        android:layout_marginTop="1dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/img_logo_netflix"
+        app:srcCompat="@drawable/capa" />
+
+    <ImageView
+        android:id="@+id/img_logo_netflix"
+        android:layout_width="43dp"
+        android:layout_height="60dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="20dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/logo" />
+
+    <TextView
+        android:id="@+id/txt_series"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Séries"
+        android:textColor="@android:color/white"
+        app:layout_constraintBottom_toBottomOf="@+id/img_logo_netflix"
+        app:layout_constraintEnd_toStartOf="@+id/txt_filmes"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/img_logo_netflix"
+        app:layout_constraintTop_toTopOf="@+id/img_logo_netflix" />
+
+    <TextView
+        android:id="@+id/txt_filmes"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Filmes"
+        android:textColor="@android:color/white"
+        app:layout_constraintBottom_toBottomOf="@+id/txt_series"
+        app:layout_constraintEnd_toStartOf="@+id/txt_minha_lista"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/txt_series"
+        app:layout_constraintTop_toTopOf="@+id/txt_series" />
+
+    <TextView
+        android:id="@+id/txt_minha_lista"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="20dp"
+        android:text="Minha Lista"
+        android:textColor="@android:color/white"
+        app:layout_constraintBottom_toBottomOf="@+id/txt_filmes"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/txt_filmes"
+        app:layout_constraintTop_toTopOf="@+id/txt_filmes" />
+
+    <ImageView
+        android:id="@+id/img_peaky_blinders"
+        android:layout_width="200dp"
+        android:layout_height="150dp"
+        android:layout_marginTop="60dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/img_logo_netflix"
+        app:srcCompat="@drawable/logo_peaky" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
